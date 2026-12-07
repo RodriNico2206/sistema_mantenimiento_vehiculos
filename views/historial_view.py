@@ -54,6 +54,7 @@ class HistorialView:
             self.resumen_var.set(
                 f"Placa: {vehiculo[1]} | {vehiculo[2]} {vehiculo[3]} | Kilometraje actual: {vehiculo[4]} km"
             )
+            self.cargar_historial()
 
     def cargar_historial(self):
         """Carga el historial de servicios del vehículo seleccionado"""
