@@ -11,7 +11,7 @@ class ExcelUtils:
             from tkinter import filedialog, messagebox
             filepath = filedialog.asksaveasfilename(
                 defaultextension=".csv",
-                filetypes=[("CSV files", "*.csv"), ("All files", "*.*")],
+                filetypes=[("CSV files", "*.csv")],
                 title="Exportar Vehículos"
             )
             if not filepath:
